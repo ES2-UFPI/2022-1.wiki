@@ -7,13 +7,13 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 # Times de Desenvolvimento. 
 
 ## EQUIPE 1 - (https://github.com/ES2-UFPI/...)
-#### Nome: ...
-#### Líder Atual: ... [login_githb](https://github.com/...)
+#### Nome: WarTank
+#### ANTONIO LISBOA DE MELO NETO: ... [Note45](https://github.com/Note45)
 #### Membros:
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
+* [ANTONIO CARLOS SOARES PRUDENCIO]- [acsprudencio](https://github.com/acsPrudencio)
+* [ISAAC AUGUSTO SANTANA BRITO]- [IsaacAugusto](https://github.com/IsaacAugusto)
+* [LARISSA DOS SANTOS BRASIL]- [Blarissa](https://github.com/Blarissa)
+* [PAULO ANDRE MOURA DOS SANTOS]- [PauloAndr](https://github.com/PauloAndr)
 
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/...)
