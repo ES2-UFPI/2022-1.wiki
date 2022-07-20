@@ -17,13 +17,13 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/...)
-#### Nome: ...
-#### Líder Atual: ... [login_githb](https://github.com/...)
+#### Nome: Altair
+#### VICTOR RIBEIRO DA SILVA: ... [login_githb](https://github.com/...)
 #### Membros:
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
+* [VICTOR RIBEIRO DA SILVA]- [vic37get](https://github.com/vic37get)
+* [JASSON CARVALHO DA SILVA]- [lordwaif](https://github.com/lordwaif)
+* [MARCELO JÂNIO ARAÚJO MORAES]- [marcelojanio](https://github.com/marcelojanio)
+* [GUTEMBERG DE OLIVEIRA RIBEIRO]- [login_gihub](https://github.com/...)
 
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/...)
