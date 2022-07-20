@@ -16,7 +16,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * PAULO ANDRE MOURA DOS SANTOS - [PauloAndr](https://github.com/PauloAndr)
 
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 2 - (https://github.com/ES2-UFPI/Altair)
 #### Nome: Altair
 #### VICTOR RIBEIRO DA SILVA: ... [login_githb](https://github.com/...)
 #### Membros:
