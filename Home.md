@@ -18,12 +18,12 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/Altair)
 #### Nome: Altair
-#### VICTOR RIBEIRO DA SILVA: ... [login_githb](https://github.com/...)
+#### VICTOR RIBEIRO DA SILVA: ... [vic37get](https://github.com/vic37get)
 #### Membros:
 * [VICTOR RIBEIRO DA SILVA]- [vic37get](https://github.com/vic37get)
 * [JASSON CARVALHO DA SILVA]- [lordwaif](https://github.com/lordwaif)
 * [MARCELO JÂNIO ARAÚJO MORAES]- [marcelojanio](https://github.com/marcelojanio)
-* [GUTEMBERG DE OLIVEIRA RIBEIRO]- [login_gihub](https://github.com/...)
+* [GUTEMBERG DE OLIVEIRA RIBEIRO]- [GutembOliveira](https://github.com/GutembOliveira)
 
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/...)
