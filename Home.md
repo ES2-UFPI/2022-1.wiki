@@ -26,7 +26,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [GUTEMBERG DE OLIVEIRA RIBEIRO]- [GutembOliveira](https://github.com/GutembOliveira)
 
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 3 - (https://github.com/ES2-UFPI/ChegaJa)
 #### Nome: 4Tech
 #### Líder Atual: ... [jhoisz](https://github.com/jhoisz)
 #### Membros:
