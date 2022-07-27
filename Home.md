@@ -27,13 +27,13 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/...)
-#### Nome: ...
-#### Líder Atual: ... [login_githb](https://github.com/...)
+#### Nome: 4Tech
+#### Líder Atual: ... [jhoisz](https://github.com/jhoisz)
 #### Membros:
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
+* [ANDERSON ARAUJO GUIMARAES]- [Guimaand](https://github.com/Guimaand)
+* [JHOISNAYRA VITORIA RODRIGUES DE ALMEIDA]- [jhoisz](https://github.com/jhoisz)
+* [ELUVYA TELES PIAUILINO]- [eluvya](https://github.com/eluvya)
+* [RUBEM ESLLEY VIANA DOS SANTOS ROCHA]- [Eslley](https://github.com/Eslley)
 
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/...)
