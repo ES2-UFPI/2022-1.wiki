@@ -6,7 +6,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 1 - (https://github.com/ES2-UFPI/WarTank)
 #### Nome: WarTank
 #### ANTONIO LISBOA DE MELO NETO: ... [Note45](https://github.com/Note45)
 #### Membros:
