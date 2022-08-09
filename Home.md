@@ -54,6 +54,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * Rodrigo do Nascimento Borges - [r-borgess](https://github.com/r-borgess)
 * Lucas William Gomes do Amaral - [lucaswilliamgomes](https://github.com/lucaswilliamgomes)
 * Alison Luiz Ribeiro Louzeiro - [louzeiroalison](https://github.com/louzeiroalison)
+* Gabriel Rodrigues de Sousa - [meloneng](https://github.com/meloneng)
 
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/...)
