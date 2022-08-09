@@ -16,8 +16,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * PAULO ANDRE MOURA DOS SANTOS - [PauloAndr](https://github.com/PauloAndr)
 
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/Altair)
-#### Nome: Altair
+## EQUIPE 2 - (https://github.com/ES2-UFPI/ChegaJa)
+#### Nome: 4Tech
 #### Líder Atual: ... [jhoisz](https://github.com/jhoisz)
 #### Membros:
 * [ANDERSON ARAUJO GUIMARAES]- [Guimaand](https://github.com/Guimaand)
@@ -36,8 +36,9 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [João Pedro Gomes Carvalho]- [TitusAwakes](https://github.com/TitusAwakes)
 
 
-## EQUIPE 4 - (https://github.com/ES2-UFPI/ChegaJa)
-#### Nome: 4Tech
+## EQUIPE 4 - (https://github.com/ES2-UFPI/Altair)
+#### Nome: Altair
+
 #### VICTOR RIBEIRO DA SILVA: ... [vic37get](https://github.com/vic37get)
 #### Membros:
 * [VICTOR RIBEIRO DA SILVA]- [vic37get](https://github.com/vic37get)
