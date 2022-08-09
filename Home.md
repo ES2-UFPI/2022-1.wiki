@@ -50,8 +50,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: QuizTime
 #### Líder Atual: ... [SSantos425](https://github.com/SSantos425)
 #### Membros:
-* Samuel Santos Araujo Borges- [SSantos425](https://github.com/SSantos425)
-* RODRIGO DO NASCIMENTO BORGES- [r-borgess](https://github.com/r-borgess)
+* Samuel Santos Araujo Borges - [SSantos425](https://github.com/SSantos425)
+* RODRIGO DO NASCIMENTO BORGES - [r-borgess](https://github.com/r-borgess)
 * [NOME COMPLETO]- [login_gihub](https://github.com/...)
 * [NOME COMPLETO]- [login_gihub](https://github.com/...)
 
