@@ -47,10 +47,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/...)
-#### Nome: ...
-#### Líder Atual: ... [login_githb](https://github.com/...)
+#### Nome: QuizTime
+#### Líder Atual: ... [SSantos425](https://github.com/SSantos425)
 #### Membros:
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
+* [Samuel Santos Araujo Borges]- [SSantos425](https://github.com/SSantos425)
 * [NOME COMPLETO]- [login_gihub](https://github.com/...)
 * [NOME COMPLETO]- [login_gihub](https://github.com/...)
 * [NOME COMPLETO]- [login_gihub](https://github.com/...)
