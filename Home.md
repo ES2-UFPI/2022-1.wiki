@@ -51,7 +51,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Líder Atual: ... [SSantos425](https://github.com/SSantos425)
 #### Membros:
 * [Samuel Santos Araujo Borges]- [SSantos425](https://github.com/SSantos425)
-* [NOME COMPLETO]- [login_gihub](https://github.com/...)
+* [RODRIGO DO NASCIMENTO BORGES]- [r-borgess](https://github.com/r-borgess)
 * [NOME COMPLETO]- [login_gihub](https://github.com/...)
 * [NOME COMPLETO]- [login_gihub](https://github.com/...)
 
