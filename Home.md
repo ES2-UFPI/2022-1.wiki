@@ -46,7 +46,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [João Pedro Gomes Carvalho]- [TitusAwakes](https://github.com/TitusAwakes)
 
 
-## EQUIPE 5 - (https://github.com/ES2-UFPI/...)
+## EQUIPE 5 - (https://github.com/ES2-UFPI/QuizTime)
 #### Nome: QuizTime
 #### Líder Atual: ... [SSantos425](https://github.com/SSantos425)
 #### Membros:
