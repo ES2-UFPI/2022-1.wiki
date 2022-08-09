@@ -8,7 +8,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 1 - (https://github.com/ES2-UFPI/WarTank)
 #### Nome: WarTank
-#### ANTONIO LISBOA DE MELO NETO: ... [Note45](https://github.com/Note45)
+#### ISAAC AUGUSTO SANTANA BRITO - [IsaacAugusto](https://github.com/IsaacAugusto)
 #### Membros:
 * ANTONIO CARLOS SOARES PRUDENCIO - [acsprudencio](https://github.com/acsPrudencio)
 * ISAAC AUGUSTO SANTANA BRITO - [IsaacAugusto](https://github.com/IsaacAugusto)
