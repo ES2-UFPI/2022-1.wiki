@@ -20,10 +20,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: Altair
 #### VICTOR RIBEIRO DA SILVA: ... [vic37get](https://github.com/vic37get)
 #### Membros:
-* [VICTOR RIBEIRO DA SILVA]- [vic37get](https://github.com/vic37get)
-* [JASSON CARVALHO DA SILVA]- [lordwaif](https://github.com/lordwaif)
-* [MARCELO JÂNIO ARAÚJO MORAES]- [marcelojanio](https://github.com/marcelojanio)
-* [GUTEMBERG DE OLIVEIRA RIBEIRO]- [GutembOliveira](https://github.com/GutembOliveira)
+* [ANDERSON ARAUJO GUIMARAES]- [Guimaand](https://github.com/Guimaand)
+* [JHOISNAYRA VITORIA RODRIGUES DE ALMEIDA]- [jhoisz](https://github.com/jhoisz)
+* [ELUVYA TELES PIAUILINO]- [eluvya](https://github.com/eluvya)
+* [RUBEM ESLLEY VIANA DOS SANTOS ROCHA]- [Eslley](https://github.com/Eslley)
 
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/iparking)
@@ -40,10 +40,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: 4Tech
 #### Líder Atual: ... [jhoisz](https://github.com/jhoisz)
 #### Membros:
-* [ANDERSON ARAUJO GUIMARAES]- [Guimaand](https://github.com/Guimaand)
-* [JHOISNAYRA VITORIA RODRIGUES DE ALMEIDA]- [jhoisz](https://github.com/jhoisz)
-* [ELUVYA TELES PIAUILINO]- [eluvya](https://github.com/eluvya)
-* [RUBEM ESLLEY VIANA DOS SANTOS ROCHA]- [Eslley](https://github.com/Eslley)
+* [VICTOR RIBEIRO DA SILVA]- [vic37get](https://github.com/vic37get)
+* [JASSON CARVALHO DA SILVA]- [lordwaif](https://github.com/lordwaif)
+* [MARCELO JÂNIO ARAÚJO MORAES]- [marcelojanio](https://github.com/marcelojanio)
+* [GUTEMBERG DE OLIVEIRA RIBEIRO]- [GutembOliveira](https://github.com/GutembOliveira)
 
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/QuizTime)
