@@ -26,17 +26,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [GUTEMBERG DE OLIVEIRA RIBEIRO]- [GutembOliveira](https://github.com/GutembOliveira)
 
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/ChegaJa)
-#### Nome: 4Tech
-#### Líder Atual: ... [jhoisz](https://github.com/jhoisz)
-#### Membros:
-* [ANDERSON ARAUJO GUIMARAES]- [Guimaand](https://github.com/Guimaand)
-* [JHOISNAYRA VITORIA RODRIGUES DE ALMEIDA]- [jhoisz](https://github.com/jhoisz)
-* [ELUVYA TELES PIAUILINO]- [eluvya](https://github.com/eluvya)
-* [RUBEM ESLLEY VIANA DOS SANTOS ROCHA]- [Eslley](https://github.com/Eslley)
-
-
-## EQUIPE 4 - (https://github.com/ES2-UFPI/iparking)
+## EQUIPE 3 - (https://github.com/ES2-UFPI/iparking)
 #### Nome: IParking
 #### Líder Atual: José Ribamar Pilar de Araújo Neto [joseRibamar21](https://github.com/joseRibamar21)
 #### Membros:
@@ -44,6 +34,16 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * [Cláudio Matheus da Silva Sousa]- [cmatheus10](https://github.com/cmatheus10)
 * [Jaime Gabriel Alves Pereira]- [JaimeGAlves](https://github.com/JaimeGAlves)
 * [João Pedro Gomes Carvalho]- [TitusAwakes](https://github.com/TitusAwakes)
+
+
+## EQUIPE 4 - (https://github.com/ES2-UFPI/ChegaJa)
+#### Nome: 4Tech
+#### Líder Atual: ... [jhoisz](https://github.com/jhoisz)
+#### Membros:
+* [ANDERSON ARAUJO GUIMARAES]- [Guimaand](https://github.com/Guimaand)
+* [JHOISNAYRA VITORIA RODRIGUES DE ALMEIDA]- [jhoisz](https://github.com/jhoisz)
+* [ELUVYA TELES PIAUILINO]- [eluvya](https://github.com/eluvya)
+* [RUBEM ESLLEY VIANA DOS SANTOS ROCHA]- [Eslley](https://github.com/Eslley)
 
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/QuizTime)
