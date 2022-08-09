@@ -51,9 +51,9 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Líder Atual: ... [SSantos425](https://github.com/SSantos425)
 #### Membros:
 * Samuel Santos Araujo Borges - [SSantos425](https://github.com/SSantos425)
-* RODRIGO DO NASCIMENTO BORGES - [r-borgess](https://github.com/r-borgess)
-* [Lucas William Gomes do Amaral]- [lucaswilliamgomes](https://github.com/lucaswilliamgomes)
-* Alison Luiz Ribeiro Louzeiro- louzeiroalison(https://github.com/louzeiroalison)
+* Rodrigo do Nascimento Borges - [r-borgess](https://github.com/r-borgess)
+* Lucas William Gomes do Amaral - [lucaswilliamgomes](https://github.com/lucaswilliamgomes)
+* Alison Luiz Ribeiro Louzeiro - [louzeiroalison](https://github.com/louzeiroalison)
 
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/...)
