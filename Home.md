@@ -18,7 +18,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/ChegaJa)
 #### Nome: 4Tech
-#### Líder Atual: ... [jhoisz](https://github.com/jhoisz)
+#### Líder Atual: ... [Eslley](https://github.com/Eslley)
 #### Membros:
 * [ANDERSON ARAUJO GUIMARAES]- [Guimaand](https://github.com/Guimaand)
 * [JHOISNAYRA VITORIA RODRIGUES DE ALMEIDA]- [jhoisz](https://github.com/jhoisz)
