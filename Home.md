@@ -49,7 +49,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/QuizTime)
 #### Nome: QuizTime
-#### Líder Atual: ... [SSantos425](https://github.com/SSantos425)
+#### Líder Atual: ... [meloneng](https://github.com/meloneng)
 #### Membros:
 * Samuel Santos Araujo Borges - [SSantos425](https://github.com/SSantos425)
 * Rodrigo do Nascimento Borges - [r-borgess](https://github.com/r-borgess)
