@@ -8,7 +8,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 1 - (https://github.com/ES2-UFPI/WarTank)
 #### Nome: WarTank
-#### ISAAC AUGUSTO SANTANA BRITO - [IsaacAugusto](https://github.com/IsaacAugusto)
+#### PAULO ANDRE MOURA DOS SANTOS - [PauloAndr](https://github.com/PauloAndr)
 #### Membros:
 * ANTONIO CARLOS SOARES PRUDENCIO - [acsprudencio](https://github.com/acsPrudencio)
 * ISAAC AUGUSTO SANTANA BRITO - [IsaacAugusto](https://github.com/IsaacAugusto)
