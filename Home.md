@@ -11,6 +11,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### ANTONIO CARLOS SOARES PRUDENCIO - [acsprudencio](https://github.com/acsPrudencio)
 #### Membros:
 * ANTONIO CARLOS SOARES PRUDENCIO - [acsprudencio](https://github.com/acsPrudencio)
+* ANTONIO LISBÔA DE MELO NETO - [Note45](https://github.com/note45)
 * ISAAC AUGUSTO SANTANA BRITO - [IsaacAugusto](https://github.com/IsaacAugusto)
 * LARISSA DOS SANTOS BRASIL - [Blarissa](https://github.com/Blarissa)
 * PAULO ANDRE MOURA DOS SANTOS - [PauloAndr](https://github.com/PauloAndr)
